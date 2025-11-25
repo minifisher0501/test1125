@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧家庭電器儀表板</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="dashboard">
+        <header>
+            <h1>智慧家庭電器儀表板</h1>
+        </header>
+        <main>
+            <section id="appliance-status">
+                <h2>家電狀態</h2>
+                <ul>
+                    <li>冷氣：<span id="ac-status">關閉</span></li>
+                    <li>燈：<span id="light-status">開啟</span></li>
+                    <li>電視：<span id="tv-status">關閉</span></li>
+                    <li>冰箱：<span id="fridge-status">開啟</span></li>
+                </ul>
+            </section>
+            <section id="electricity-usage">
+                <h2>用電量</h2>
+                <button id="toggle-usage">切換至本月</button>
+                <div id="usage-chart"></div>
+            </section>
+            <section id="peak-usage">
+                <h2>最高用電時段</h2>
+                <p id="peak-time">下午 2:00 - 3:00</p>
+            </section>
+            <section id="highest-appliance">
+                <h2>耗電量最高的家電</h2>
+                <p id="highest-appliance">冷氣</p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
